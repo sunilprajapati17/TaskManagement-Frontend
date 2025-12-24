@@ -1,0 +1,32 @@
+.admin-layout {
+    display: flex;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidebar {
+    position: fixed;
+    top: 56px;
+    left: -220px;
+    width: 220px;
+    height: 100%;
+    background: #fff;
+    box-shadow: 0px 5px 20px -2px #d7d5d5;
+    transition: all 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.sidebar.show {
+    left: 0;
+}
+
+.main-content {
+    flex: 1;
+    transition: all 0.3s ease-in-out;
+    margin-left: 0;
+}
+
+.admin-layout.sidebar-open .main-content {
+    margin-left: 230px;
+    transform: scale(0.98);
+}
+
